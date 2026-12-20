@@ -1,0 +1,1 @@
+Download Chewy-Regular.ttf from Google Fonts and place it in this folder.

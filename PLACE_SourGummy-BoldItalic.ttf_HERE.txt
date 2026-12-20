@@ -1,0 +1,2 @@
+Download Sour Gummy from Google Fonts, open the static/ folder, and copy
+SourGummy-BoldItalic.ttf (or SourGummy-SemiBoldItalic.ttf) into this folder.
